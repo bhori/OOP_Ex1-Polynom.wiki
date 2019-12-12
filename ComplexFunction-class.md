@@ -20,6 +20,7 @@ methods:
 10) public Operation getOp() - return the operation of this complex funcation.
 11) public function copy() - create and return a deep copy of this complex function.
 12) public String toString() - return a String representing this complex function.
+* in this method when the complex function is "None(left function,null)" the method return a String representing the left function only.
 13) public function initFromString(String s) - init and returns a complex function from a String such as: "plus(x^4+12.2x^2-5,23.4)", "max(min(3+1.4X^3-34x,2x^8),10.08x^4)".
 14) public double f(double x) - Compute and returns the value of the complex function at point x.
 15) public boolean equals(Object obj) - Test if this complex function is logically equals to obj.
