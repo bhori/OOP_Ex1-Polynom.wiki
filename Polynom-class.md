@@ -24,4 +24,4 @@ methods:
 12) public function copy() - create and return a deep copy of this Polynom.
 13) public Iterator<Monom> iteretor() - return an Iterator (of Monoms) over this Polynom.
 14) public String toString() - return a String that represents the polynom.
-15) public function initFromString(String s) - 
+15) public function initFromString(String s) - init and returns a new Polynom from a String.
