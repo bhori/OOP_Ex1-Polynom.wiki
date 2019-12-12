@@ -6,6 +6,11 @@ constructors:
 1) public ComplexFunction(function f1) - create a complex function with left function and none operation.
 2) public ComplexFunction(Operation op, function f1, function f2) - create a complex function were op is operation, f1 is the left function and f2 is the right function.
 3) public ComplexFunction(String s, function f1, function f2) - create a complex function were s represents operation, f1 is the left function and f2 is the right function.
+* this constructors throws exception in the following cases: 
+1) left function is null.
+2) None(f1,f2) where f1,f2 exist (not null).
+3) plus(f1, null), mul(f1, null), div(f1, null), max(f1, null), min(f1, null), comp(f1, null).
+
 
 methods:
 1) public double f(double x) - this method returns the value of the complex function at point x.
